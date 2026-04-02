@@ -1,1 +1,46 @@
-resposta da prova 
+Explique com suas palavras o que é versionamento de código e qual problema ele resolve no desenvolvimento de software.
+
+é um sistema que registra mudanças em arquivos ao longo tempo, permetindo recuperar versões especificas.
+
+Explique a diferença entre Git e GitHub.
+
+GitHub É um site de codigo aberto, usado para salvar projetos e codigos
+GIT É a base de comandos, que utilizamos para registrar, salvar, recuperar mudanças de arquivos e etc.
+
+Explique a função dos comandos: git add, git commit e git push. Dê um exemplo para cada.
+
+git add - se colocar git add nome do arquivo, ele vai adicionar apenas o especifico se colocar git add. ele adiciona todos
+
+git commit - ele salva as alterações ou seu projeto, e adiciona um comentario doque você fez ou alterou
+
+git push - ele envia os commits locais para o repositorio remoto que é o github | ele pega todos arquivos da sua pasta e envia para o seu repositorio do git hub
+
+O que é uma branch? Por que ela é importante?
+
+Branch ela é uma linha do tempo onde você salva e modifica as alterações do seu projeto, a branch master é importante pois é um onde fica o seu projeto principal
+
+Explique o que é um conflito e como ele pode ser resolvido.
+
+Conflito ele acontece quando adiciona a mesma coisa em 2 linhas do tempo diferentes, ele e resolvido quando remove/apaga os erros dentro do arquivo ou projeto.
+
+O que o git status faz? Dê Exemplos.
+
+Ele mostra que a branch master esta ativa, e mostra se houve alguma alteração | Se não tiver alteração ele vai dizer no cmd e falar que esta clear
+
+Quais comandos de configuração inicial do git?
+
+git config global user name "nome do usuario"
+git config --global user email "email"
+
+O que o git log faz?
+
+O log é a linha do tempo completa do seu projeto, mostrando todos os commits em ordem
+
+O que é o arquivo README.md?
+
+Ele é um arquivo de documento, onde salva as documentações do seu projeto.
+
+Analisando a imagem 1, responda: 
+O que esse trecho representa e como resolver esse conflito corretamente?
+
+Ele apresenta um conflito, para resolver abre o arquivo e apaga os erros.
